@@ -9,3 +9,10 @@
 margin-left:5px ;
 margin-bottom: 20px;
 }
+
+.recommendedVideos_videos{
+     display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+
+  gap: 10px;
+}
