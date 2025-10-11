@@ -1,12 +1,52 @@
-# React + Vite
+# 🎬 YouTube Clone
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A simple **YouTube Clone** built with **React + Vite**, using **Supabase** for storing and fetching videos.
 
-Currently, two official plugins are available:
+This project allows users to watch and upload videos, similar to YouTube. All backend operations are handled through Supabase.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+---
 
-## Expanding the ESLint configuration
+## 🚀 Features
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 🎥 Watch uploaded videos
+- ❤️ Like videos
+- ⬆️ Upload new videos via Supabase
+- ⚡ Built with **React + Vite**
+- 🎨 Styled with **CSS**
+- 🌐 Environment variables for configuration
+
+---
+
+## 🛠️ Tech Stack
+
+| Technology | Purpose |
+|-------------|----------|
+| **React + Vite** | Frontend UI and app logic |
+| **Supabase** | Database and storage for videos |
+| **CSS** | Styling |
+| **JavaScript (ES6+)** | App logic and interactivity |
+
+---
+
+## ⚙️ Environment Variables
+
+Create a `.env` file in the root of your project and add the following variables:
+
+```bash
+VITE_SUPABASE_URL=your_supabase_project_url
+VITE_SUPABASE_KEY=your_supabase_anon_key
+
+🧩 Installation and Setup
+# 1️⃣ Clone the repository
+git clone https://github.com/eneida09/YouTube-Clone.git
+
+# 2️⃣ Navigate into the project folder
+cd YouTube-Clone
+
+# 3️⃣ Install dependencies
+npm install
+
+# 4️⃣ Create a .env file with your Supabase variables
+
+# 5️⃣ Start the development server
+npm run dev
